@@ -1,0 +1,265 @@
+﻿file|materials|animations|note
+E:\ASSETS\3D\Goblin by Quaternius - OdCOFSmEhl.glb|Atlas|EnemyArmature|EnemyArmature|EnemyArmature|Attack,EnemyArmature|EnemyArmature|EnemyArmature|Death,EnemyArmature|EnemyArmature|EnemyArmature|HitRecieve,EnemyArmature|EnemyArmature|EnemyArmature|Idle,EnemyArmature|EnemyArmature|EnemyArmature|Jump,EnemyArmature|EnemyArmature|EnemyArmature|Run,EnemyArmature|EnemyArmature|EnemyArmature|Walk|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Adventurers 2.0\Animations\gltf\Rig_Medium\Rig_Medium_General.glb|Character_Material|Death_A,Death_A_Pose,Death_B,Death_B_Pose,Hit_A,Hit_B,Idle_A,Idle_B,Interact,PickUp,Spawn_Air,Spawn_Ground,T-Pose,Throw,Use_Item|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Adventurers 2.0\Animations\gltf\Rig_Medium\Rig_Medium_MovementBasic.glb|Character_Material|Jump_Full_Long,Jump_Full_Short,Jump_Idle,Jump_Land,Jump_Start,Running_A,Running_B,T-Pose,Walking_A,Walking_B,Walking_C|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Adventurers 2.0\Characters\gltf\Barbarian.glb|barbarian||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Adventurers 2.0\Characters\gltf\Knight.glb|knight||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Adventurers 2.0\Characters\gltf\Mage.glb|mage||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Adventurers 2.0\Characters\gltf\Ranger.glb|ranger||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Adventurers 2.0\Characters\gltf\Rogue.glb|rogue||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Adventurers 2.0\Characters\gltf\Rogue_Hooded.glb|rogue||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Character Animations 1.1\Animations\gltf\Rig_Large\Rig_Large_CombatMelee.glb|Character_Material|Melee_1H_Slash,Melee_1H_Stab,Melee_2H_Attack,Melee_2H_Idle,Melee_2H_Slam,Melee_Block,Melee_Block_Attack,Melee_Block_Hit,Melee_Blocking,Melee_Dualwield_Slash,Melee_Dualwield_SlashCombo,Melee_Unarmed_Idle,Melee_Unarmed_Kick,Melee_Unarmed_Punch,Melee_Unarmed_Smash,T-Pose|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Character Animations 1.1\Animations\gltf\Rig_Large\Rig_Large_General.glb|Character_Material|Death_A,Death_A_Pose,Hit_A,Idle_A,Idle_B,T-Pose|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Character Animations 1.1\Animations\gltf\Rig_Large\Rig_Large_MovementAdvanced.glb|Character_Material|Dodge_Backwards,Dodge_Forward,Dodge_Left,Dodge_Right,T-Pose|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Character Animations 1.1\Animations\gltf\Rig_Large\Rig_Large_MovementBasic.glb|Character_Material|Running_A,T-Pose,Walking_A|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Character Animations 1.1\Animations\gltf\Rig_Large\Rig_Large_Simulation.glb|Character_Material|Flexing,T-Pose|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Character Animations 1.1\Animations\gltf\Rig_Large\Rig_Large_Special.glb|Character_Material|EXPERIMENTAL_Large_Transform,T-Pose|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Character Animations 1.1\Animations\gltf\Rig_Medium\Rig_Medium_CombatMelee.glb|Character_Material|Melee_1H_Attack_Chop,Melee_1H_Attack_Jump_Chop,Melee_1H_Attack_Slice_Diagonal,Melee_1H_Attack_Slice_Horizontal,Melee_1H_Attack_Stab,Melee_2H_Attack_Chop,Melee_2H_Attack_Slice,Melee_2H_Attack_Spin,Melee_2H_Attack_Spinning,Melee_2H_Attack_Stab,Melee_2H_Idle,Melee_Block,Melee_Block_Attack,Melee_Block_Hit,Melee_Blocking,Melee_Dualwield_Attack_Chop,Melee_Dualwield_Attack_Slice,Melee_Dualwield_Attack_Stab,Melee_Unarmed_Attack_Kick,Melee_Unarmed_Attack_Punch_A,Melee_Unarmed_Idle,T-Pose|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Character Animations 1.1\Animations\gltf\Rig_Medium\Rig_Medium_CombatRanged.glb|Character_Material|Ranged_1H_Aiming,Ranged_1H_Reload,Ranged_1H_Shoot,Ranged_1H_Shooting,Ranged_2H_Aiming,Ranged_2H_Reload,Ranged_2H_Shoot,Ranged_2H_Shooting,Ranged_Bow_Aiming_Idle,Ranged_Bow_Draw,Ranged_Bow_Draw_Up,Ranged_Bow_Idle,Ranged_Bow_Release,Ranged_Bow_Release_Up,Ranged_Magic_Raise,Ranged_Magic_Shoot,Ranged_Magic_Spellcasting,Ranged_Magic_Spellcasting_Long,Ranged_Magic_Summon,T-Pose|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Character Animations 1.1\Animations\gltf\Rig_Medium\Rig_Medium_General.glb|Character_Material|Death_A,Death_A_Pose,Death_B,Death_B_Pose,Hit_A,Hit_B,Idle_A,Idle_B,Interact,PickUp,Spawn_Air,Spawn_Ground,T-Pose,Throw,Use_Item|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Character Animations 1.1\Animations\gltf\Rig_Medium\Rig_Medium_MovementAdvanced.glb|Character_Material|Crawling,Crouching,Dodge_Backward,Dodge_Forward,Dodge_Left,Dodge_Right,Running_HoldingBow,Running_HoldingRifle,Running_Strafe_Left,Running_Strafe_Right,Sneaking,T-Pose,Walking_Backwards|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Character Animations 1.1\Animations\gltf\Rig_Medium\Rig_Medium_MovementBasic.glb|Character_Material|Jump_Full_Long,Jump_Full_Short,Jump_Idle,Jump_Land,Jump_Start,Running_A,Running_B,T-Pose,Walking_A,Walking_B,Walking_C|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Character Animations 1.1\Animations\gltf\Rig_Medium\Rig_Medium_Simulation.glb|Character_Material|Cheering,Lie_Down,Lie_Idle,Lie_StandUp,Push_Ups,Sit_Chair_Down,Sit_Chair_Idle,Sit_Chair_StandUp,Sit_Floor_Down,Sit_Floor_Idle,Sit_Floor_StandUp,Sit_Ups,T-Pose,Waving|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Character Animations 1.1\Animations\gltf\Rig_Medium\Rig_Medium_Special.glb|Character_Material|EXPERIMENTAL_Medium_Transform,Skeletons_Awaken_Floor,Skeletons_Awaken_Floor_Long,Skeletons_Awaken_Standing,Skeletons_Death,Skeletons_Death_Pose,Skeletons_Death_Resurrect,Skeletons_Idle,Skeletons_Inactive_Floor_Pose,Skeletons_Inactive_Standing_Pose,Skeletons_Spawn_Ground,Skeletons_Taunt,Skeletons_Taunt_Longer,Skeletons_Walking,T-Pose|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Character Animations 1.1\Animations\gltf\Rig_Medium\Rig_Medium_Tools.glb|Character_Material|Chop,Chopping,Dig,Digging,Fishing_Bite,Fishing_Cast,Fishing_Catch,Fishing_Idle,Fishing_Reeling,Fishing_Struggling,Fishing_Tug,Hammer,Hammering,Holding_A,Holding_B,Holding_C,Lockpick,Lockpicking,Pickaxe,Pickaxing,Saw,Sawing,T-Pose,Work_A,Work_B,Work_C,Working_A,Working_B,Working_C|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Character Animations 1.1\Mannequin Character\characters\Mannequin_Large.glb|Character_Material||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Character Animations 1.1\Mannequin Character\characters\Mannequin_Medium.glb|Character_Material||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\archeryrange.gltf.glb|Brown,Stone,White,BrownDark,Beige,Red||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\barracks.gltf.glb|Brown,Stone,White,BrownDark,Beige,StoneDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\bridge.gltf.glb|Stone||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\bridge_roofed.gltf.glb|Stone,Brown,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\castle.gltf.glb|Stone,StoneDark,BrownDark,Brown,White||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\detail_forestA.gltf.glb|GreenDark,BrownDark,Stone||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\detail_forestB.gltf.glb|GreenDark,BrownDark,Stone||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\detail_hill.gltf.glb|Green,BrownDark,GreenDark,Stone||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\detail_rocks.gltf.glb|Stone||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\detail_rocks_small.gltf.glb|Stone||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\detail_treeA.gltf.glb|BrownDark,GreenDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\detail_treeB.gltf.glb|BrownDark,GreenDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\detail_treeC.gltf.glb|BrownDark,GreenDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\farm_plot.gltf.glb|Yellow,Brown,Beige,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\forest.gltf.glb|BrownDark,GreenDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\house.gltf.glb|Beige,Stone,White,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\lumbermill.gltf.glb|Brown,Stone,White,BrownDark,Metal||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\market.gltf.glb|Beige,Stone,White,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\mill.gltf.glb|Brown,BrownDark,Beige,White,Stone||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\mine.gltf.glb|Stone,BrownDark,Black,Metal,WoodDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\mountain.gltf.glb|Stone||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\wall_corner.gltf.glb|Stone||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\wall_gate.gltf.glb|Stone,StoneDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\wall_gate_closed.gltf.glb|Stone,StoneDark,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\wall_hexCornerA.gltf.glb|Stone||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\wall_hexCornerB.gltf.glb|Stone||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\wall_straight.gltf.glb|Stone||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\watchtower.gltf.glb|Stone,BrownDark,StoneDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\watermill.gltf.glb|BrownDark,Stone,White,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\objects\gltf\well.gltf.glb|Stone,StoneDark,BrownDark,Brown,Water,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest.gltf.glb|Green||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_detail.gltf.glb|Green,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadA.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadA_detail.gltf.glb|Green,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadB.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadB_detail.gltf.glb|Green,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadC.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadC_detail.gltf.glb|Green,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadD.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadD_detail.gltf.glb|Green,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadE.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadE_detail.gltf.glb|Green,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadF.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadF_detail.gltf.glb|Green,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadG.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadG_detail.gltf.glb|Green,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadH.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadH_detail.gltf.glb|Green,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadI.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadI_detail.gltf.glb|Green,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadJ.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadJ_detail.gltf.glb|Green,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadK.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadK_detail.gltf.glb|Green,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadL.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadL_detail.gltf.glb|Green,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadM.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_roadM_detail.gltf.glb|Green,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_transitionA.gltf.glb|Green,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_transitionB.gltf.glb|Green,BrownDark,White||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_waterA.gltf.glb|Green,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_waterA_detail.gltf.glb|Green,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_waterA_empty.gltf.glb|Green||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_waterB.gltf.glb|Green,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_waterB_detail.gltf.glb|Green,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_waterB_empty.gltf.glb|Green||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_waterC.gltf.glb|Green,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_waterC_detail.gltf.glb|Green,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_waterC_empty.gltf.glb|Green||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_waterD.gltf.glb|Green,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_waterD_detail.gltf.glb|Green,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_forest_waterD_empty.gltf.glb|Green||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock.gltf.glb|Brown||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_detail.gltf.glb|Brown,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadA.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadA_detail.gltf.glb|Brown,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadB.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadB_detail.gltf.glb|Brown,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadC.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadC_detail.gltf.glb|Brown,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadD.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadD_detail.gltf.glb|Brown,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadE.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadE_detail.gltf.glb|Brown,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadF.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadF_detail.gltf.glb|Brown,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadG.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadG_detail.gltf.glb|Brown,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadH.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadH_detail.gltf.glb|Brown,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadI.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadI_detail.gltf.glb|Brown,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadJ.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadJ_detail.gltf.glb|Brown,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadK.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadK_detail.gltf.glb|Brown,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadL.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadL_detail.gltf.glb|Brown,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadM.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_roadM_detail.gltf.glb|Brown,BrownDark,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_transitionA.gltf.glb|Brown,BrownDark,Green||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_transitionB.gltf.glb|Brown,BrownDark,White||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_waterA.gltf.glb|Brown,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_waterA_detail.gltf.glb|Brown,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_waterA_empty.gltf.glb|Brown||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_waterB.gltf.glb|Brown,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_waterB_detail.gltf.glb|Brown,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_waterB_empty.gltf.glb|Brown||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_waterC.gltf.glb|Brown,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_waterC_detail.gltf.glb|Brown,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_waterC_empty.gltf.glb|Brown||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_waterD.gltf.glb|Brown,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_waterD_detail.gltf.glb|Brown,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_rock_waterD_empty.gltf.glb|Brown||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand.gltf.glb|Beige||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_detail.gltf.glb|Beige,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadA.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadA_detail.gltf.glb|Beige,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadB.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadB_detail.gltf.glb|Beige,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadC.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadC_detail.gltf.glb|Beige,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadD.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadD_detail.gltf.glb|Beige,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadE.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadE_detail.gltf.glb|Beige,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadF.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadF_detail.gltf.glb|Beige,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadG.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadG_detail.gltf.glb|Beige,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadH.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadH_detail.gltf.glb|Beige,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadI.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadI_detail.gltf.glb|Beige,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadJ.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadJ_detail.gltf.glb|Beige,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadK.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadK_detail.gltf.glb|Beige,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadL.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadL_detail.gltf.glb|Beige,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadM.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_roadM_detail.gltf.glb|Beige,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_transitionA.gltf.glb|Beige,BrownDark,Green||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_transitionB.gltf.glb|Beige,BrownDark,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_waterA.gltf.glb|Beige,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_waterA_detail.gltf.glb|Beige,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_waterA_empty.gltf.glb|Beige||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_waterB.gltf.glb|Beige,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_waterB_detail.gltf.glb|Beige,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_waterB_empty.gltf.glb|Beige||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_waterC.gltf.glb|Beige,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_waterC_detail.gltf.glb|Beige,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_waterC_empty.gltf.glb|Beige||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_waterD.gltf.glb|Beige,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_waterD_detail.gltf.glb|Beige,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_sand_waterD_empty.gltf.glb|Beige||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_water.gltf.glb|Water||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\hex\gltf\hex_water_detail.gltf.glb|BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest.gltf.glb|Green||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_detail.gltf.glb|Green,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_roadA.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_roadA_detail.gltf.glb|Green,Beige,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_roadB.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_roadB_detail.gltf.glb|Green,Beige,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_roadC.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_roadC_detail.gltf.glb|Green,Beige,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_roadD.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_roadD_detail.gltf.glb|Green,Beige,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_roadE.gltf.glb|Green,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_roadE_detail.gltf.glb|Green,Beige,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_waterInnerCorner.gltf.glb|Green,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_waterInnerCorner_empty.gltf.glb|Green,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_waterInnerCorner_noSides.gltf.glb|Green,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_waterOuterCorner.gltf.glb|Green,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_waterOuterCorner_empty.gltf.glb|Green,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_waterOuterCorner_noSides.gltf.glb|Green,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_waterStraight.gltf.glb|Green,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_waterStraight_empty.gltf.glb|Green,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_forest_waterStraight_noSides.gltf.glb|Green,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock.gltf.glb|Brown||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_detail.gltf.glb|Brown,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_roadA.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_roadA_detail.gltf.glb|Brown,Beige,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_roadB.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_roadB_detail.gltf.glb|Brown,Beige,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_roadC.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_roadC_detail.gltf.glb|Brown,Beige,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_roadD.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_roadD_detail.gltf.glb|Brown,Beige,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_roadE.gltf.glb|Brown,Beige||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_roadE_detail.gltf.glb|Brown,Beige,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_waterInnerCorner.gltf.glb|Brown,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_waterInnerCorner_empty.gltf.glb|Brown,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_waterInnerCorner_noSides.gltf.glb|Brown,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_waterOuterCorner.gltf.glb|Brown,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_waterOuterCorner_empty.gltf.glb|Brown,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_waterOuterCorner_noSides.gltf.glb|Brown,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_waterStraight.gltf.glb|Brown,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_waterStraight_empty.gltf.glb|Brown,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_rock_waterStraight_noSides.gltf.glb|Brown,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand.gltf.glb|Beige||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_detail.gltf.glb|Beige,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_roadA.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_roadA_detail.gltf.glb|Beige,Brown,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_roadB.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_roadB_detail.gltf.glb|Beige,Brown,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_roadC.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_roadC_detail.gltf.glb|Beige,Brown,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_roadD.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_roadD_detail.gltf.glb|Beige,Brown,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_roadE.gltf.glb|Beige,Brown||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_roadE_detail.gltf.glb|Beige,Brown,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_waterInnerCorner.gltf.glb|Beige,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_waterInnerCorner_empty.gltf.glb|Beige,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_waterInnerCorner_noSides.gltf.glb|Beige,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_waterOuterCorner.gltf.glb|Beige,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_waterOuterCorner_empty.gltf.glb|Beige,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_waterOuterCorner_noSides.gltf.glb|Beige,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_waterStraight.gltf.glb|Beige,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_waterStraight_empty.gltf.glb|Beige,BrownDark||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_sand_waterStraight_noSides.gltf.glb|Beige,BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_water.gltf.glb|Water||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_water_detail.gltf.glb|BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_water_detail_empty.gltf.glb|BrownDark||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_water_detail_noSides.gltf.glb|BrownDark,Water||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Medieval Builder 1.0\Models\tiles\square\gltf\square_water_empty.gltf.glb|Water||HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Skeletons 1.1\Animations\gltf\Rig_Medium\Rig_Medium_General.glb|Character_Material|Death_A,Death_A_Pose,Death_B,Death_B_Pose,Hit_A,Hit_B,Idle_A,Idle_B,Interact,PickUp,Spawn_Air,Spawn_Ground,T-Pose,Throw,Use_Item|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Skeletons 1.1\Animations\gltf\Rig_Medium\Rig_Medium_MovementBasic.glb|Character_Material|Jump_Full_Long,Jump_Full_Short,Jump_Idle,Jump_Land,Jump_Start,Running_A,Running_B,T-Pose,Walking_A,Walking_B,Walking_C|HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Skeletons 1.1\characters\gltf\Skeleton_Mage.glb|skeleton,Glow||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Skeletons 1.1\characters\gltf\Skeleton_Minion.glb|skeleton,Glow||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Skeletons 1.1\characters\gltf\Skeleton_Rogue.glb|skeleton,Glow||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\KayKit Skeletons 1.1\characters\gltf\Skeleton_Warrior.glb|skeleton,Glow||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\Medieval Pack\medieval_village_pack.glb|village_atlas,arena_atlas,atlas_asia_pack||MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\Quaternius Bestiary\Exports\GLB (Godot-Unreal)\Imp.glb|MI_Imp||HAS-CLIPS
+E:\ASSETS\3D\Ready\Quaternius Bestiary\Exports\GLB (Godot-Unreal)\Puglin.glb|MI_Puglin||HAS-CLIPS
+E:\ASSETS\3D\Ready\Quaternius Dragons\Dragon by Quaternius - 3rUm1cN3yp.glb|Dragon_Main,Dragon_Secondary,Dragon_Horn,Eye_White,Eye_Black|CharacterArmature|Death,CharacterArmature|Fast_Flying,CharacterArmature|Flying_Idle,CharacterArmature|Headbutt,CharacterArmature|HitReact,CharacterArmature|No,CharacterArmature|Punch,CharacterArmature|Yes|MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\Quaternius Dragons\Dragon by Quaternius - VBvzjFIYws.glb|Eyes,Main,Main,Belly,Claws,Wings|DragonArmature|Dragon_Attack,DragonArmature|Dragon_Attack2,DragonArmature|Dragon_Death,DragonArmature|Dragon_Flying,DragonArmature|Dragon_Hit|MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\Quaternius Dragons\Dragon Evolved by Quaternius - LlwD0QNUPj.glb|Dragon_Main,Dragon_Secondary,Dragon_Horn,Eye_White,Eye_Black|CharacterArmature|Death,CharacterArmature|Fast_Flying,CharacterArmature|Flying_Idle,CharacterArmature|Headbutt,CharacterArmature|HitReact,CharacterArmature|No,CharacterArmature|Punch,CharacterArmature|Yes|MULTI-MATERIAL HAS-CLIPS
+E:\ASSETS\3D\Ready\Town Tileset\TownTiles_003.glb|||HAS-CLIPS
